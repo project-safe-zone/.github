@@ -29,6 +29,6 @@ Posted by Bertrand Martel
 Retrieved 2026-12-01, License - CC BY-SA 4.0
 -->
 
-<a href="https://github.com/orgs/project-safe-zone/people">
-  <img src="https://github.com/project-safe-zone.png" alt="Project Safe Zone Members" />
+<a href="https://github.com/project-safe-zone/.github/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=project-safe-zone/.github" />
 </a>
