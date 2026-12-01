@@ -19,3 +19,16 @@ Rapid and accurate identification of safe landing areas is therefore essential w
 
 Project Safe Zone proposes an AI system for the preventive identification of safe areas. It combines machine learning with the analysis of satellite imagery and presents the results as heat maps. The system will be evaluated using satellite imagery and geographic data that indicate trees, obstacles, visible damage, urban areas, mountains, water, and suitable zones. The evaluation will verify whether the heat map assigns low suitability to hazardous areas and high suitability to safe ones.
 The expected goal is to minimize response times and maximize rescues.
+
+### People
+
+<!--
+Original snippet from:
+Source - https://stackoverflow.com/a/68037640
+Posted by Bertrand Martel
+Retrieved 2026-12-01, License - CC BY-SA 4.0
+-->
+
+<a href="https://github.com/orgs/project-safe-zone/people">
+  <img src="https://github.com/project-safe-zone.png" alt="Project Safe Zone Members" />
+</a>
